@@ -7,7 +7,7 @@ It does not describe the content or meaning of the messages, only the bitstream 
 For messsage content and usage see [The Evohome Protocol wiki](https://github.com/Evsdd/The-Evohome-Protocol/wiki)
 
 ## Method of transmission
-The messages are transmitted as a bitstream between devices using 868Mhz radios.
+The messages are transmitted as a bitstream between devices using 868MHz radios.
 
 The bitstream is the output of an 8N1 serial UART at 38400 baud.  i.e. each 8 bits of message data are transmitted prefixed by a **START** bit and followed by a **STOP** bit.
 
