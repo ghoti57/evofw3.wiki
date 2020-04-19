@@ -23,7 +23,7 @@ The byte values are 0xFF and 0x00.  These will appear in the bitstream as
 **`<S>11111111<p><S>00000000<p>`**  
 This is the only place in a properly formatted message that 9 consecutive space bits will be found  
 i.e. **`<S>00000000`**  
-The STOP bit that follows these bits identifies the byte boundary within the packet bitstream.
+The STOP bit that follows these bits identifies the byte boundary within the packet bitstream (indicated by | below).
 
 ## Header
 The header is a fixed 3 byte sequence which acts a signature to identify the message as an evohome message.
@@ -43,8 +43,8 @@ The coding means that each actual message bytes requires two bytes to be transmi
 ## Packet Format Summary
 In summary, the overall structure of a transmitted packet is  
 
-    <           pre-amble                  ><    sync-word     ><         header             >< Message Body ><trailer ><train   >  
-    <   55   ><   55   ><   55   ><   55   ><   FF   ><   00   ><   33   ><   55   ><   53   >< Message Body ><   35   ><   55   >  
+    <           pre-amble                  > <    sync-word     > | <         header             > < Message Body > <trailer > <train   >  
+    <   55   ><   55   ><   55   ><   55   > <   FF   ><   00   > | <   33   ><   55   ><   53   > < Message Body > <   35   > <   55   >  
     S10101010pS10101010pS10101010pS10101010pS11111111pS00000000pS11001100pS10101010pS11001010p< Message Body >S10101100pS10101010p  
   
 The [Message Body](https://github.com/ghoti57/evofw3/wiki/Message-Format#message-format) is formed by decoding pairs of packet bytes.
