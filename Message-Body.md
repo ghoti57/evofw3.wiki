@@ -1,4 +1,4 @@
-# Message Format
+# Message Body
 Each message is made up of a sequence of MANDATORY and optional fields.
 * The fields always appear in the same order.
 * All the fields except payload are fixed length
