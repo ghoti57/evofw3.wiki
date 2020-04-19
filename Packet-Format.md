@@ -47,4 +47,4 @@ In summary, the overall structure of a transmitted packet is
     <   55   ><   55   ><   55   ><   55   > <   FF   ><   00   > | <   33   ><   55   ><   53   > < Message Body > <   35   > <   55   >  
     S10101010pS10101010pS10101010pS10101010p S11111111pS00000000p | S11001100pS10101010pS11001010p < Message Body > S10101100p S10101010p  
   
-The [Message Body](https://github.com/ghoti57/evofw3/wiki/Message-Format#message-format) is formed by decoding pairs of packet bytes.
+The [Message Body](https://github.com/ghoti57/evofw3/wiki/Message-Body#message-body) is formed by decoding pairs of packet bytes.
