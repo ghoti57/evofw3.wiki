@@ -5,6 +5,6 @@ Each message is made up of a sequence of MANDATORY and optional fields.
 
 ## Message Fields
 
-    < HEADER><addr1><addr2><addr3><OPCODE><LENGTH><PAYLOAD><CHECKSUM>  
-    <   1   ><  6  ><  6  ><  6  ><  2   ><  1   ><length ><   1    >  
+    < HEADER><addr0><addr1><addr2><param0><param1><OPCODE><LENGTH><PAYLOAD><CHECKSUM>  
+    <   1   ><  6  ><  6  ><  6  ><  1   ><  1   ><  2   ><  1   ><length ><   1    >  
   
