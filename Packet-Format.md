@@ -18,7 +18,8 @@ It will appear as **`<S>10101010<p><S>10101010<p><S>10101010<p><S>10101010<p>`**
 ## Sync-Word
 The Sync-Word is a two byte pattern that provides byte level alignment for the rest of the packet.
 
-The byte values are 0xFF and 0x00.  These will appear in the bitstream as **`<S>11111111<p><S>00000000<p>`**
+The byte values are 0xFF and 0x00.  These will appear in the bitstream as  
+**`<S>11111111<p><S>00000000<p>`**  
 This is the only place in a properly formatted message that 9 consecutive space bits will be found i.e. **`<S>00000000`**
 
 ## Header
