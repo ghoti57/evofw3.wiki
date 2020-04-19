@@ -22,7 +22,8 @@ The Sync-Word is a two byte pattern that provides byte level alignment for the r
 The byte values are 0xFF and 0x00.  These will appear in the bitstream as  
 **`<S>11111111<p><S>00000000<p>`**  
 This is the only place in a properly formatted message that 9 consecutive space bits will be found  
-i.e. **`<S>00000000`**
+i.e. **`<S>00000000`**  
+The STOP bit that follows these bits identifies the byte boundary within the packet bitstream.
 
 ## Header
 The header is a fixed 3 byte sequence which acts a signature to identify the message as an evohome message.
