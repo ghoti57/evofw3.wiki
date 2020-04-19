@@ -3,7 +3,8 @@ Each message is transmitted in a **packet** which has a fixed 3-byte header and 
 
 The packet is preceded by a training **pre-amble** and a 2-byte **sync-word**.  It is followed by more training bytes.
 
-So the overall format of a packet is **`<pre-amble><sync-word><header><Evohome Message><trailer><training>`**
+So the overall format of a packet is  
+**`<pre-amble><sync-word><header><Evohome Message><trailer><training>`**
 
 ## Training
 Training bytes are bytes with alternating **mark** (one) and **space** (zero) bits.  START and STOP bits around the training byte continue this pattern so that a sequence of training bytes are a continuous stream of zeros.  Since START is a **space** and STOP is a **mark** this fixes the value of a traininng byte as 0x55.
