@@ -40,16 +40,25 @@ The 24 bits specify two parts of the address as `<ttttttii iiiiiiii iiiiiiii>`
 These are printed as a pair of decimal values `TT:IIIIII`  
 
 ### Param 0, Param 1
-Optional fields  
+Optional fields.  
+Each param is a single byte field.  
+Param 1 is never seen in Evohome messages.  
 
 ### Opcode
-A mandatory field  
+A mandatory field.  
+This 2 byte field specifies the type of payload in the message.  
+Details of the different types can be found in [The Evohome Protocol wiki](https://github.com/Evsdd/The-Evohome-Protocol/wiki)
 
 ### Length
-A mandatory field  
+A mandatory field.  
+This single byte field specifies the number of bytes present in the following Payload field.  
 
 ### Payload
-A mandatory field  
+A mandatory field.  
+A variable length field containing a sequence of bytes.  The number of bytes is specified by the preceding Length parameter.  
+The meaning of the bytes is discussed in [The Evohome Protocol wiki](https://github.com/Evsdd/The-Evohome-Protocol/wiki)
 
 ### Checksum
 A mandatory field  
+This single byte field is calculated so that the low order 8 bits of the arithmetic sum of all the message bytes, from header to checksum inclusive, is zero.  
+i.e. the checksum has the value `0x100 - ( (sum of other bytes) & 0xFF )`
