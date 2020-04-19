@@ -12,4 +12,4 @@ The bitstream is the output of an 8N1 serial UART at 38400 baud. i.e. each 8 bit
 
 The data bits are transmitted least significant bit first (LSB).
 
-A stream of bytes forms a [Packet](https://github.com/ghoti57/evofw3/wiki/Packet_Format)
+A stream of bytes forms a [Packet](https://github.com/ghoti57/evofw3/wiki/Packet-Format#packet-format)
