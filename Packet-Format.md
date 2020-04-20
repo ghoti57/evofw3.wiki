@@ -7,7 +7,7 @@ So the overall format of a packet is
 **`<pre-amble><sync-word><header><Evohome Message><trailer><training>`**
 
 ## Training
-Training bytes are bytes with alternating **mark** (one) and **space** (zero) bits.  START and STOP bits around the training byte continue this pattern so that a sequence of training bytes are a continuous stream of zeros.  Since START is a **space** and STOP is a **mark** this fixes the value of a traininng byte as 0x55.
+Training bytes are bytes with alternating **mark** (one) and **space** (zero) bits.  START and STOP bits around the training byte continue this pattern so that a sequence of training bytes are a continuous stream of alternating zeros and ones.  Since START is a **space** and STOP is a **mark** this fixes the value of a training byte as 0x55.
 
 This appears in the bitstream as `0 10101010 1` or **`<S>10101010<p>`**
 
