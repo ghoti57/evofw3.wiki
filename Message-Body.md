@@ -33,7 +33,10 @@ The bits are used as follows `<00TTAAPP>` where
 
 ### Addr 0, Addr 1, Addr 2
 Optional fields.  
+The addresses in each message vary with the message function (Opcode)  
+
 Each address is specified by 24 bits in 3 bytes.  
+
 The 24 bits specify two parts of the address as `<ttttttii iiiiiiii iiiiiiii>`  
 `tttttt` specifies the type or class of device being addressed  
 `ii iiiiiiiii iiiiiiii` is the type specific index  
@@ -47,7 +50,7 @@ Param 1 is never seen in Evohome messages.
 ### Opcode
 A mandatory field.  
 This 2 byte field specifies the type of payload in the message.  
-Details of the different types can be found in [The Evohome Protocol wiki](https://github.com/Evsdd/The-Evohome-Protocol/wiki)
+Details of the different opcode values can be found in [The Evohome Protocol wiki](https://github.com/Evsdd/The-Evohome-Protocol/wiki)
 
 ### Length
 A mandatory field.  
