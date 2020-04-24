@@ -15,3 +15,7 @@ The data bits are transmitted least significant bit first (LSB).
 A stream of bytes forms a [Packet](https://github.com/ghoti57/evofw3/wiki/Packet-Format#packet-format).
 
 Each packet is a container for a single [Evohome Message](https://github.com/ghoti57/evofw3/wiki/Message-Format#message-format)
+
+## Hardware
+The [Hardware Plaftforms](https://github.com/ghoti57/evofw3/wiki/Hardware-Platforms#hardware-platforms) page describes the requirements for hardware that can be used to capture the packet stream and details of various specific platforms that hav been used.
+ 
