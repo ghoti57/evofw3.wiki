@@ -4,7 +4,6 @@
 * MCU:  ATM329P
 
 ## CC1100 Initialisation sequence
-
     SRES
 
     IOCFG2    0x0D
@@ -46,6 +45,15 @@
     SIDLE
     SPWD
 
-    
+## Pre-transmit sequence
+    IOCFG2    0x2E
+
+    SIDLE
+    STX
+
+## Post-transmit sequence
+    SIDLE
+
+    SRX
 
 
