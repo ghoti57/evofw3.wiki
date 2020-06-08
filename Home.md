@@ -17,6 +17,6 @@ A stream of bytes forms a [[Packet|Packet-Format#packet-format]].
 Each packet is a container for a single [[Evohome Message|Message-Format#message-format]]
 
 ## Hardware
-The [[Hardware Plaftforms|Hardware-Platforms#hardware-platforms]] page describes the requirements for hardware that can be used to capture the packet stream and details of various specific platforms that hav been used.
+The [[Hardware Platforms|Hardware-Platforms#hardware-platforms]] page describes the requirements for hardware that can be used to capture the packet stream and details of various specific platforms that hav been used.
 
-[[HoneyWell Devices|Honeywell-devices] lists the hardware information known about different Honeywell devices used in the Evohome system
+[[HoneyWell Devices|Honeywell-devices]] lists the hardware information known about different Honeywell devices used in the Evohome system
