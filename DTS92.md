@@ -15,8 +15,8 @@
     FSCTRL1   0x06
     FSCTRL0   0x00
     FREQ2     0x21
-    FREQ2     0x65
-    FREQ2     0x90
+    FREQ1     0x65
+    FREQ0     0x90
     MDMCFG4   0x6A
     MDMCFG3   0x83
     MDMCFG2   0x10
