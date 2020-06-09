@@ -3,7 +3,9 @@
 * Radio: CC1100
 * MCU:  ATM329P
 
-## CC1100 Initialisation sequence
+## CC1100 Sequences
+There are a number of command sequence sent to the CC1100 at different times in the activity cycle of the DTS92
+### CC1100 Initialisation sequence
     Hard Reset
     SRES
 
@@ -45,27 +47,23 @@
     TEST0     0x09
     SIDLE
     SPWD
-
-## Pre-transmit sequence
+### Pre-transmit sequence
     IOCFG2    0x2E
 
     SIDLE
     STX
-
-## Post-transmit sequence
+### Post-transmit sequence
     SIDLE
 
     SRX
-
-## Power-on sequence
+### Power-on sequence
     SFSTXON
     IOCFG2    0x0D
     SRX
-
-## Power-down sequence
+### Power-down sequence
     SIDLE
     IOCFG2    0x2E
     SPWD
 
-
+## 
 
