@@ -4,6 +4,7 @@
 * MCU:  ATM329P
 
 ## CC1100 Initialisation sequence
+    Hard Reset
     SRES
 
     IOCFG2    0x0D
@@ -55,5 +56,16 @@
     SIDLE
 
     SRX
+
+## Power-on sequence
+    SFSTXON
+    IOCFG2    0x0D
+    SRX
+
+## Power-down sequence
+    SIDLE
+    IOCFG2    0x2E
+    SPWD
+
 
 
