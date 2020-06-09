@@ -80,48 +80,67 @@ There are a number of command sequence sent to the CC1100 at different times in 
     Power-down
     361 mS
     Pre-transmit
-    DTS92 sends W Zone Mode
+    DTS92 sends W Zone Mode to CTLR
     Post-transmit
-    CTLR sends I zone-mode
+    CTLR sends I zone-mode to DTS92
     26.74 mS (GDO2 noise)
     Power-down
     4.8mS
     Pre-transmit
-    DTS92 sends RQ rf_check
+    DTS92 sends RQ rf_check to CTLR
     post-transmit
-    CTLR sends RP rf_check
+    CTLR sends RP rf_check to DTS92
     144.9 mS (GDO2 noise)
     Power-down
     267.4 mS
     Pre-transmit
-    DTS92 sends W setpoint
+    DTS92 sends W setpoint to CTLR
     post-transmit
     160 mS (GDO2 noise)
     Power-down
     2826 mS (3 S after previous pre-transmit)
     Pre-transmit
-    DTS92 sends W setpoint
+    DTS92 sends W setpoint to CTLR
     post-transmit
     159.4 mS (GDO2 noise)
     Power-down
     326.9 mS
     Pre-transmit
-    DTS92 sends temperature
+    DTS92 announces relay-demand
     Post-transmit
     7.5 mS (GDO2 noise)
     Power-down
     3479 mS
     Pre-transmit
-    DTS92 sends device_battery
+    DTS92 announces relay_demand
     Post-Transmit
     2.1 mS
     Power-down
     485.2 mS
     Pre-transmit
-    DTS92 sends device_battery
+    DTS92 announces temperature
     Post-Transmit
     3.1 mS
     Power-down
+    3482 mS
+    Pre-transmit
+    DTS92 announces temperature
+    Post-Transmit
+    7.9 mS
+    Power-down
+    478.8 mS
+    Pre-transmit
+    DTS92 announces device_battery
+    Post Transmit
+    2.4 mS
+    Power-down
+    3484 mS
+    Pre-transmit
+    DTS92 announces device_battery
+    Post Transmit
+    7.4 mS
+    Power-down
+    
 
 
     
