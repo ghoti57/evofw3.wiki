@@ -67,78 +67,78 @@ There are a number of command sequence sent to the CC1100 at different times in 
 
 ## Initial power on sequence
     Power-on
-    11.72 mS
+    - 11.72 mS
     Initialisation
-    19.04 mS (GDO2 silent)
+    - 19.04 mS (GDO2 silent)
     Initialisation
-    33.66 mS (GDO2 noise)
+    - 33.66 mS (GDO2 noise)
     Power-down
     Power-on
-    WAIT for controller
+    = WAIT for controller
     CTLR sends Sync Cycle (+220 Sec), Setpoint, Temperature announcements
-    29.84 mS (GDO2 noise)
+    - 29.84 mS (GDO2 noise)
     Power-down
-    361 mS
+    - 361 mS
     Pre-transmit
     DTS92 sends W Zone Mode to CTLR
     Post-transmit
     CTLR sends I zone-mode to DTS92
-    26.74 mS (GDO2 noise)
+    - 26.74 mS (GDO2 noise)
     Power-down
-    4.8mS
+    - 4.8mS
     Pre-transmit
     DTS92 sends RQ rf_check to CTLR
     post-transmit
     CTLR sends RP rf_check to DTS92
-    144.9 mS (GDO2 noise)
+    - 144.9 mS (GDO2 noise)
     Power-down
-    267.4 mS
+    - 267.4 mS
     Pre-transmit
     DTS92 sends W setpoint to CTLR
     post-transmit
-    160 mS (GDO2 noise)
+    - 160 mS (GDO2 noise)
     Power-down
-    2826 mS (3 S after previous pre-transmit)
+    - 2826 mS (3 S after previous pre-transmit)
     Pre-transmit
     DTS92 sends W setpoint to CTLR
     post-transmit
-    159.4 mS (GDO2 noise)
+    - 159.4 mS (GDO2 noise)
     Power-down
-    326.9 mS
+    - 326.9 mS
     Pre-transmit
     DTS92 announces relay-demand
     Post-transmit
-    7.5 mS (GDO2 noise)
+    - 7.5 mS (GDO2 noise)
     Power-down
-    3479 mS
+    - 3479 mS
     Pre-transmit
     DTS92 announces relay_demand
     Post-Transmit
-    2.1 mS
+    - 2.1 mS
     Power-down
-    485.2 mS
+    - 485.2 mS
     Pre-transmit
     DTS92 announces temperature
     Post-Transmit
-    3.1 mS
+    - 3.1 mS
     Power-down
-    3482 mS
+    - 3482 mS
     Pre-transmit
     DTS92 announces temperature
     Post-Transmit
-    7.9 mS
+    - 7.9 mS
     Power-down
-    478.8 mS
+    - 478.8 mS
     Pre-transmit
     DTS92 announces device_battery
     Post Transmit
-    2.4 mS
+    - 2.4 mS
     Power-down
-    3484 mS
+    - 3484 mS
     Pre-transmit
     DTS92 announces device_battery
     Post Transmit
-    7.4 mS
+    - 7.4 mS
     Power-down
     
 
