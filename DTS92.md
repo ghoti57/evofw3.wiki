@@ -65,5 +65,68 @@ There are a number of command sequence sent to the CC1100 at different times in 
     IOCFG2    0x2E
     SPWD
 
-## 
+## Initial power on sequence
+    Power-on
+    11.72 mS
+    Initialisation
+    19.04 mS (GDO2 silent)
+    Initialisation
+    33.66 mS (GDO2 noise)
+    Power-down
+    Power-on
+    WAIT for controller
+    CTLR sends Sync Cycle (+220 Sec), Setpoint, Temperature announcements
+    29.84 mS (GDO2 noise)
+    Power-down
+    361 mS
+    Pre-transmit
+    DTS92 sends W Zone Mode
+    Post-transmit
+    CTLR sends I zone-mode
+    26.74 mS (GDO2 noise)
+    Power-down
+    4.8mS
+    Pre-transmit
+    DTS92 sends RQ rf_check
+    post-transmit
+    CTLR sends RP rf_check
+    144.9 mS (GDO2 noise)
+    Power-down
+    267.4 mS
+    Pre-transmit
+    DTS92 sends W setpoint
+    post-transmit
+    160 mS (GDO2 noise)
+    Power-down
+    2826 mS (3 S after previous pre-transmit)
+    Pre-transmit
+    DTS92 sends W setpoint
+    post-transmit
+    159.4 mS (GDO2 noise)
+    Power-down
+    326.9 mS
+    Pre-transmit
+    DTS92 sends temperature
+    Post-transmit
+    7.5 mS (GDO2 noise)
+    Power-down
+    3479 mS
+    Pre-transmit
+    DTS92 sends device_battery
+    Post-Transmit
+    2.1 mS
+    Power-down
+    485.2 mS
+    Pre-transmit
+    DTS92 sends device_battery
+    Post-Transmit
+    3.1 mS
+    Power-down
+
+
+    
+
+
+
+    
 
