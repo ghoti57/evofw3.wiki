@@ -1,4 +1,5 @@
 # HGI80
 
 * Radio: TDA5250
-* MCU:  ATM329P
+* MCU:   Ti 23AFG2WG4 M430F148
+
