@@ -5,11 +5,19 @@ The evofw3 firmware has an autotune mechanism to overcome this problem. This wil
 In order to autotune a module connect it to a host computer and open a basic serial connection.  For simplicity of use the tool used should either have local echo enabled or have an input line window that can be used to type commands.
 The tool should be configured to send both CR and LF at the end of each line.
 
-The autotune process takes approximately 45 minutes.  While it is running You will see good AND bad received messages reported in the serial together with lines that look like
-
-{{{!C D 21 65 5A}}}
-
 
 To start the autotune process enter the command
 
 {{{!FT}}}
+The autotune process takes approximately 45 minutes.  While it is running You will see good AND bad received messages reported in the serial together with lines that look like
+
+{{{!C D 21 65 5A}}}
+
+You can check whether it's complete at any time by sending
+
+{{{!F}}}
+It will report the current frequency parameter and, if it's still searching, will report {{{Tuning}}}
+
+When it has finished you can save the tuning parameters with 
+
+{{{!FS}}}
