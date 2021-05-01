@@ -12,4 +12,6 @@ The kit for the entire module comprises a PCB, SS Micro, CC1101, Antenna connect
 
 ![SSM KIT](images/ssm_red_kit.jpg)
 
-![SSM KIT](images/ssm(r)-a.jpg)![SSM KIT](images/ssm(r)-b.jpg)
+![SSM KIT](images/ssm(r)-a.jpg)![SSM KIT](images/ssm(r)-b.jpg) 
+The SSM micro cab be attached either side of the PCB but it is important to ensure that the USB connectors are visible when the green module side.
+The antenna can also be mounted either side of the PCB
