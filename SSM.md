@@ -5,3 +5,5 @@ The SSM is a USB module based on a SS Micro Atmega32u4 [(e.g.)](https://www.ebay
 It uses a custom PCB that can carry either a green or red cc1101 module.
 The PCB has header connections for the SS MIcro PCB and either a through hole or edge mounted antenna connector.
 
+
+![SSM PCB](https://github.com/ghoti57/evofw3.wiki.git/images/ssm-pcb.jpg)
