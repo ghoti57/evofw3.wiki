@@ -12,6 +12,10 @@ The autotune process takes approximately 45 minutes.  While it is running You wi
 
 You can check whether it's complete at any time by sending {{{!F}}}
 
+You can re-run the autotune process at any time without resetting the calibration.  You should not expect exactly the same result every time.  A small difference should produce a module that is accurate enough to transmit and receive messages successfully.
+
+You can reset the tuning parameters to default with {{{!FR}}} followed by {{{!FS}}}
+
 It will report the current frequency parameter and, if it's still searching, will report {{{Tuning}}}
 
 When it has finished you can save the tuning parameters with {{{!FS}}}
