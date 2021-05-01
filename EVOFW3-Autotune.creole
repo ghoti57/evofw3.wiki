@@ -1,0 +1,9 @@
+Some CC1101 modules, especially the [green](CC1101#green-module) ones have 26MHz crystals that are so inaccurate that the standard configuration parameters for the cc1101 are not capable of tuning the cc1101 to the required 868.3MHz carrier frequency resulting in very poor ability to both receive and transmit evohome messages.
+
+The evofw3 firmware has an autotune mechanism to overcome this problem.
+
+In order to autotune a module connect it to a host computer and open a basic serial connection.  For simplicity of use the tool used should either have local echo enabled or have an input line window that can be used to type commands.
+The tool should be configured to send both CR and LF at the end of each line.
+
+To start the autotune process enter the following command
+{{!FT}}
