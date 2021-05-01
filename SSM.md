@@ -7,3 +7,7 @@ The PCB has header connections for the SS MIcro PCB and either a through hole or
 
 
 ![SSM PCB](images/ssm-pcb.jpg)
+
+The kit for the entire module comprises a PCB, SS Micro, CC1101, Antenna connector and antenna
+
+![SSM KIT](imakes/ssm-kit.jpg)
