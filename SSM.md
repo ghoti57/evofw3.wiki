@@ -6,4 +6,4 @@ It uses a custom PCB that can carry either a green or red cc1101 module.
 The PCB has header connections for the SS MIcro PCB and either a through hole or edge mounted antenna connector.
 
 
-![SSM PCB](https://github.com/ghoti57/evofw3.wiki.git/images/ssm-pcb.jpg)
+![SSM PCB](images/ssm-pcb.jpg)
