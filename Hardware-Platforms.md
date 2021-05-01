@@ -19,7 +19,9 @@ Any attempts to tune the receiver clock are pointless since each message can com
 
 If the clocks are significantly different the stop/start bits will drift at the receiver compared to the transmitter and byte synchronisation will be lost.  To avoid this would require over-sampling of the data signal by at least 4 times and preferably 8 times the bit rate i.e. 152000 Hz to 304000 Hz.
 
-To achieve this sampling rate would require interrupts at the corresponding frequency.  At the higher rate this is only about 50 cycles/sample for a 16MHZ avr MCU to collect, analyse the samples to determine a bit value, deal with the clock slip and generate the byte values.  Overall a very challenging problem.  
+To achieve this sampling rate would require interrupts at the corresponding frequency.  At the higher rate this is only about 50 cycles/sample for a 16MHZ avr MCU to collect, analyse the samples to determine a bit value, deal with the clock slip and generate the byte values.  Overall a very challenging problem.
+
+Examples of platforms that require a SW UART approach include the Atmega328p based [NaonoCUL](https://www.ebay.co.uk/itm/nanoCUL-USB-Stick-FTDI-CC1101-868MHz-FW-1-67-Knick-Antenne-FHEM-CUL-868-Adapter-/372221622516)
 
 
 ## Hardware UART
@@ -29,5 +31,6 @@ The HW UART automatically strips the START/STOP bits from the bitstream.
 
 The approach also shares the problem of the sampling rate being derived from the local clock but can oversample in hardware.
 
-A HW uart solution does not require per bit processing and will run on an 8MHz avr processor.
+A HW UART solution does not require per bit processing and will run on an 8MHz avr processor.
 
+Examples of a platform that support a HW UART approach include the Atmega32u4 based [CULV3](https://www.smarthome-agentur.de/produkt/nanocul-868-mhz-premium-wie-ftdi-cc1101-sma-transceiver-cul-stick-ccu2-fhem/)
