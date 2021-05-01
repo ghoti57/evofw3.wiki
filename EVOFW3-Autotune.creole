@@ -6,4 +6,4 @@ In order to autotune a module connect it to a host computer and open a basic ser
 The tool should be configured to send both CR and LF at the end of each line.
 
 To start the autotune process enter the following command
-{{!FT}}
+{{{!FT}}}
