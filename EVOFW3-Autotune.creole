@@ -6,18 +6,10 @@ In order to autotune a module connect it to a host computer and open a basic ser
 The tool should be configured to send both CR and LF at the end of each line.
 
 
-To start the autotune process enter the command
+To start the autotune process enter the command {{{!FT}}}
+The autotune process takes approximately 45 minutes.  While it is running You will see good AND bad received messages reported in the serial together with lines that look like {{{!C D 21 65 5A}}}
 
-{{{!FT}}}
-The autotune process takes approximately 45 minutes.  While it is running You will see good AND bad received messages reported in the serial together with lines that look like
-
-{{{!C D 21 65 5A}}}
-
-You can check whether it's complete at any time by sending
-
-{{{!F}}}
+You can check whether it's complete at any time by sending {{{!F}}}
 It will report the current frequency parameter and, if it's still searching, will report {{{Tuning}}}
 
-When it has finished you can save the tuning parameters with 
-
-{{{!FS}}}
+When it has finished you can save the tuning parameters with {{{!FS}}}
