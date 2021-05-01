@@ -21,7 +21,7 @@ If the clocks are significantly different the stop/start bits will drift at the 
 
 To achieve this sampling rate would require interrupts at the corresponding frequency.  At the higher rate this is only about 50 cycles/sample for a 16MHZ avr MCU to collect, analyse the samples to determine a bit value, deal with the clock slip and generate the byte values.  Overall a very challenging problem.
 
-Examples of platforms that require a SW UART approach include the Atmega328p based [NaonoCUL](https://www.ebay.co.uk/itm/nanoCUL-USB-Stick-FTDI-CC1101-868MHz-FW-1-67-Knick-Antenne-FHEM-CUL-868-Adapter-/372221622516)
+Examples of platforms that require a SW UART approach include the Atmega328p based [NanoCUL](https://www.ebay.co.uk/itm/nanoCUL-USB-Stick-FTDI-CC1101-868MHz-FW-1-67-Knick-Antenne-FHEM-CUL-868-Adapter-/372221622516)
 
 
 ## Hardware UART
