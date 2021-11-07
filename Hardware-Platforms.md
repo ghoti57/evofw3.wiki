@@ -33,4 +33,10 @@ The approach also shares the problem of the sampling rate being derived from the
 
 A HW UART solution does not require per bit processing and will run on an 8MHz avr processor.
 
-Examples of a platform that support a HW UART approach include the Atmega32u4 based [CULV3](https://www.smarthome-agentur.de/produkt/nanocul-868-mhz-premium-wie-ftdi-cc1101-sma-transceiver-cul-stick-ccu2-fhem/)
+Examples of a platform that support a HW UART approach include the Atmega32u4 based [CULV3](https://www.smarthome-agentur.de/produkt/nanocul-868-mhz-premium-wie-ftdi-cc1101-sma-transceiver-cul-stick-ccu2-fhem/).
+
+At the time I originally wrote this wiki entry the CULV3 was the only 32u4 device I knew about.  It is unfortunately not ideal for use with evofw3 because it uses a different bootloader (DFU) - see [flashing to nanocul not working](https://github.com/ghoti57/evofw3/issues/22) which explains how to overcome this.
+
+I have also seen problems related to the performance of the cc1101 module used in at least one batch of these devices ([Setting controller mode or set point not working from Domoticz](https://github.com/ghoti57/evofw3/issues/6) and  [No response on specific command](https://github.com/ghoti57/evofw3/issues/12)
+
+The recommended 32u4 device is this one [SSM-D](https://indalo-tech.onlineweb.shop/SSM-D/p7844707_21129532.aspx) (designed & built by me)
