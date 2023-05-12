@@ -15,8 +15,8 @@ The bits are used as follows `<00TTAAPP>` where
 * TT specifies the type of the message  
     `TT`  
     `00 RQ`  
-    `01  W`  
-    `10  I`  
+    `01  I`  
+    `10  W`  
     `11 RP`  
 
 * AA specifies which address fields are present  
