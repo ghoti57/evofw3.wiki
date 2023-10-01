@@ -1,3 +1,5 @@
+**NOTE: this procedure is only intended for devices like thos described below.  It is not necessary for any device bought from Indalo Tech**
+
 Some CC1101 modules, especially the [[green|CC1101#green-module]] ones have 26MHz crystals that are so inaccurate that the standard configuration parameters for the cc1101 are not capable of tuning the cc1101 to the required 868.3MHz carrier frequency resulting in very poor ability to both receive and transmit evohome messages.
 
 The evofw3 firmware has an autotune mechanism to overcome this problem. This will try to find the optimum frequency parameters for your cc1101.
