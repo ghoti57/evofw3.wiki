@@ -18,4 +18,7 @@ The antenna can also be mounted either side of the PCB
 
 ## SSM-D2
 The latest version of an Atmega32U4 based device from [Indalo Tech](https://indalo-tech.onlineweb.shop/product/ssm-d2)
-## SSM-D2
+
+### Reprogramming Instructions
+* Install the Arduino GUI
+
