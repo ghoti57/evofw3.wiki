@@ -22,7 +22,7 @@ The latest version of an Atmega32U4 based device from [Indalo Tech](https://inda
 ### Reprogramming Instructions
 1. Install the Arduino GUI (version >= 1.8.13)
 * Select _File, Preferences_ and paste the following link into _Additional Board Manager URLs_ https://raw.githubusercontent.com/ghoti57/evofw3_avr/master/package_evofw3_boards_index.json
-* Close Preferences
+*. Close Preferences
 2. Configure Arduino
 * Select _Tools, Board, Boards Manager_
   * type **evofw3** in the search bar
@@ -36,4 +36,5 @@ The latest version of an Atmega32U4 based device from [Indalo Tech](https://inda
   * Select _Pro Micro_
 3. Plug in the SSM-D2
 * In Windows Device Manager you should see an new Com Port appear as a _USB Serial Device_
-
+* Select _Sketch, Verify/Compile_
+* Select _Sketch, Upload_ 
