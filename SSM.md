@@ -34,23 +34,26 @@ The latest version of an Atmega32U4 based device from [Indalo Tech](https://inda
   * Select _atmega32u4 (5V 16Mhz)_
 * Select _Tools, Pinout_
   * Select _Pro Micro_
-3. Get a copy of **evofw3** from [here]<https://github.com/ghoti57/evofw3)
-* open evofw3.ino in arduino
+3. Get a copy of **evofw3**
+* open evofw3.ino in Arduino
 4. Plug in the SSM-D2
-* In Windows Device Manager you should see an new Com Port appear as a _USB Serial Device_
-* Select _Tools, Port_ and choose the new Com Port
+* In Windows Device Manager you should see an new COM Port appear as a _USB Serial Device_
+* Select _Tools, Port_ and choose the new COM Port
 * Select _Sketch, Verify/Compile_
 * Select _Sketch, Upload_
 
 ### Recovery Instructions
-If you have attempted to reprogram an SSM-D2 without selectiong the options described in 2 above the firmware will not boot correctly and the COM Port will not be visible and/or neither LED will light
+If you have attempted to reprogram an SSM-D2 without selecting the options described in 2 above the firmware will not boot correctly and the COM Port will not be visible and/or neither LED will light
 
 If you have a _DEAD_ device you can verify this is the problem by monitoring Device Manager and pressing the reset button on the PCB.  On windows you will hear an audio signal that a device has been detected and you will see a COM Port labeled _Arduino Micro Bootloader_.  This COM port will disappear after 8-10 seconds.
 
 To reprogram the device from this state follow steps 1 and 2 as above and then
 * In _Files, Preferences_
   * Select Show verbose output during **compilation** and **upload**
-* Select _Tools, Port_ and choose **ANY** visible COM Port
+* Select _Tools, Port_ and choose **ANY** visible COM Port that is not being used by another application (COMx)
 * Select _Sketch, Verify/Compile_
 * Select _Sketch, Upload_
+  * Monitor the arduino console output until you see a line saying **Forcing reset using 1200bps open/close on port COMx**
+  * followed by multiple occurrences of a line similar to **PORTS {COMx, COMy4, } / {COMx, COMy, } => {}** 
+
 
