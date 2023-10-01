@@ -39,4 +39,4 @@ At the time I originally wrote this wiki entry the CULV3 was the only 32u4 devic
 
 I have also seen problems related to the performance of the cc1101 module used in at least one batch of these devices ([Setting controller mode or set point not working from Domoticz](https://github.com/ghoti57/evofw3/issues/6) and  [No response on specific command](https://github.com/ghoti57/evofw3/issues/12)
 
-The recommended 32u4 device is this one [SSM-D](https://indalo-tech.onlineweb.shop/SSM-D/p7844707_21129532.aspx) (designed & built by me)
+The recommended 32u4 device is this one [SSM-D2](https://indalo-tech.onlineweb.shop/product/ssm-d2) (designed & built by me)
