@@ -1,3 +1,8 @@
+### Identification
+The SSM-D2 Rev B has a black PCB and processor module.
+
+It uses an E07-900MM10S (10x10 mm)
+
 ### Expected behaviour
 1. When you plug the device into the Host USB port the LED will light.
 
