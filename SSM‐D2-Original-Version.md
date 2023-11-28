@@ -1,7 +1,7 @@
 ### Identification
 The original SSM-D2 has a blue PCB and processor module.
 
-It uses an E07-900M10S (14x20 mm)
+It uses an [E07-900M10S](https://github.com/ghoti57/evofw3/wiki/CC1101#e07-900m10s) (14x20 mm)
 
 The LEDs are visible through the holes on the bottom of the PCB
 
