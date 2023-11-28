@@ -1,10 +1,6 @@
 
 The latest version of an Atmega32U4 based device from [Indalo Tech](https://indalo-tech.onlineweb.shop/product/ssm-d2)
 
-### Expected behaviour
-For a description of expected behaviour see one of the following pages
-[[SSM‐D2: Original Version]] or [[SSM‐D2: Rev B]]
-
 ### Reprogramming Instructions
 1. Install the Arduino GUI (version >= 1.8.13)
 * Select _File, Preferences_ and paste the following link into _Additional Board Manager URLs_ https://raw.githubusercontent.com/ghoti57/evofw3_avr/master/package_evofw3_boards_index.json
