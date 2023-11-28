@@ -1,7 +1,7 @@
 
 The latest version of an Atmega32U4 based device from [Indalo Tech](https://indalo-tech.onlineweb.shop/product/ssm-d2)
 
-See here for details of the [[Original Version|SSM-%2D-D2 Original Version]] and [[Revision B|SSM-D2 Revision B]] of the SSM-D2
+See here for details of the [[Original Version|SSM‐D2-Original-Version]] and [[Revision B|SSM‐D2-Revision-B]] of the SSM-D2
 
 ### Reprogramming Instructions
 1. Install the Arduino GUI (version >= 1.8.13)
