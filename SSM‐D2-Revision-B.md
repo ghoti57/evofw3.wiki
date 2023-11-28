@@ -5,8 +5,8 @@ It uses an E07-900MM10S (10x10 mm)
 
 The LED is next to the SDA pin on the processor module
 
-![SSM PCB](images/SSM-D2-Rev-B.jpg)
-![SSM PCB](images/SSM-D2-Rev-B-Antenna.jpg)
+![SSM-D2 Rev B PCB](images/SSM-D2-Rev-B.jpg)
+![SSM-D2 Rev B](images/SSM-D2-Rev-B-Antenna.jpg)
 
 ### Expected behaviour
 1. When you plug the device into the Host USB port the LED will light.
