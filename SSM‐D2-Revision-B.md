@@ -3,6 +3,8 @@ The SSM-D2 Rev B has a black PCB and processor module.
 
 It uses an E07-900MM10S (10x10 mm)
 
+The LED is next to the SDA pin on the processor module
+
 ![SSM PCB](images/SSM-D2-Rev-B.jpg)
 ![SSM PCB](images/SSM-D2-Rev-B-Antenna.jpg)
 
