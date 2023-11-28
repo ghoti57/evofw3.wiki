@@ -1,0 +1,10 @@
+### Expected behaviour
+1. When you plug the device into the Host USB port one of the two LEDs should light.
+
+2. When you open the serial port presented by the device from the Host the first line of output will report the firmware version like this:
+
+**# evofw3 0.7.1**
+
+and the second LED will light.
+
+3. Whenever a message is received or transmitted the second LED will flicker.
