@@ -3,7 +3,10 @@ The original SSM-D2 has a blue PCB and processor module.
 
 It uses an E07-900M10S (14x20 mm)
 
-The LEDs are visible through the hole on the bottom of the PCB
+The LEDs are visible through the holes on the bottom of the PCB
+
+![SSM-D2 PCB](images/SSM-D2.jpg)
+![SSM-D2](images/SSM-D2-Antenna.jpg)
 
 
 ### Expected behaviour
