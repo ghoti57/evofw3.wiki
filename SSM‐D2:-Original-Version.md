@@ -1,3 +1,9 @@
+### Identification
+The original SSM-D2 has a blue PCB and processor module.
+
+It uses an E07-900M10S (14x20 mm)
+
+
 ### Expected behaviour
 1. When you plug the device into the Host USB port one of the two LEDs should light.
 
