@@ -1,7 +1,7 @@
 ### Identification
 The SSM-D2 Rev B has a black PCB and processor module.
 
-It uses an E07-900MM10S (10x10 mm)
+It uses an [E07-900M10S](https://github.com/ghoti57/evofw3/wiki/CC1101#e07-900mm10s) (10x10 mm)
 
 The LED is next to the SDA pin on the processor module
 
